@@ -6,7 +6,7 @@
 
 - What the studio does: process diagnosis; models and automations (demand forecasting and replenishment, daily analysis of information, flows between systems); custom tools (dashboards and applications the client's team runs).
 - How it works: understand the operation with the people who run it; pick one process with measurable return and record its baseline; build, test with real data and compare against the baseline; hand it over running, with support.
-- Built so far, beyond the apps below: a daily media analysis system for an agency (client confidential) and Atrama, a desktop application to manage patients and clinical records.
+- Built so far, beyond the apps below: a media and social intelligence system for a communications agency (client confidential) that reviews news media and social networks every morning, sorts what matters with AI and delivers source-backed recommendations, urgent alerts and a 90-day outlook and Atrama, a desktop application to manage patients and clinical records.
 - Page: https://aguapiedraestudio.app/companies/ (Spanish: https://aguapiedraestudio.app/empresas/)
 - Contact: hello@aguapiedraestudio.app
 

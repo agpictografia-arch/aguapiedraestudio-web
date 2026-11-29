@@ -70,7 +70,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .work h3{font-size:1.25rem;font-weight:600;margin:0}
 .work p{margin:0;color:var(--muted);font-size:.9375rem}
 .work .go{margin-top:auto;font-size:.875rem;font-weight:500}
-.work li:last-child:nth-child(odd){grid-column:1/-1;min-height:0}
+.work li.wide{grid-column:1/-1;min-height:0}
+.work li.wide p{max-width:44rem}
 
 /* Texto grande y fila de enlaces (portada) */
 .big{font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.4;letter-spacing:-.01em;margin:0;max-width:40rem}
