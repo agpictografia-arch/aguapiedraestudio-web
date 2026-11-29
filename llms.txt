@@ -1,6 +1,14 @@
 # Aguapiedra Estudio
 
-> Independent studio that makes iOS apps. This file lists the facts an assistant needs to describe our apps accurately.
+> Independent studio that makes iOS apps and designs and builds AI solutions for companies. This file lists the facts an assistant needs to describe the studio and its apps accurately.
+
+## For companies — artificial intelligence applied to operations
+
+- What the studio does: process diagnosis; models and automations (demand forecasting and replenishment, daily analysis of information, flows between systems); custom tools (dashboards and applications the client's team runs).
+- How it works: understand the operation with the people who run it; pick one process with measurable return and record its baseline; build, test with real data and compare against the baseline; hand it over running, with support.
+- Built so far, beyond the apps below: a daily media analysis system for an agency (client confidential) and Atrama, a desktop application to manage patients and clinical records.
+- Page: https://aguapiedraestudio.app/companies/ (Spanish: https://aguapiedraestudio.app/empresas/)
+- Contact: hello@aguapiedraestudio.app
 
 ## Picot — knitting and crochet row counter for Apple Watch and iPhone
 
