@@ -10,6 +10,14 @@ Sitio estático (HTML/CSS/JS sin build) de las apps de Aguapiedra Estudio. Domin
 - **IndexNow:** clave en `9fcaa630bbd44705907cbc128509558c.txt` (raíz, no borrar). Tras publicar páginas nuevas o cambios, avisar con `https://api.indexnow.org/indexnow?url=<url>&key=<clave>`.
 - DNS: no tocar MX, TXT (SPF, `apple-domain`, `_dmarc`) ni `sig1._domainkey`: son el correo de iCloud.
 
+## Estudio: portada, `/companies/` y `/empresas/` (29-nov-2026)
+
+- Todo lo que produce Aguapiedra como estudio lleva la línea Dieter Rams: `estudio.css` (Archivo de Google Fonts, retícula de 12 columnas, rojo del logo `#ED1C24` como único acento; `#C8141B` para texto pequeño). Las páginas de cada app conservan su marca.
+- Logo: `img/aguapiedra-logo.svg`, convertido de `C:\Diseño\AGUAPIEDRA ESTUDIO\logo aguapiedra.pdf`. No redibujar.
+- `/companies/` (EN) y `/empresas/` (ES), con hreflang entre ambas. Brief: `docs/briefs/empresas.md`. Voz del estudio, nunca primera persona; contacto hello@, sin teléfono.
+- No nombrar clientes ni proyectos confidenciales; el análisis de medios va sin nombre. Atrama, autorizado por su cliente (Tony 29-nov). Sin marcas de empleos anteriores de Tony.
+- `.vercelignore` deja fuera de la web `CLAUDE.md`, `docs/` y `.claude/`. Archivo interno nuevo = revisar que no se publique.
+
 ## Gates de Tony
 
 - **Push o merge a `main` = publicar la web.** Solo con OK explícito de Tony y solo textos ratificados por él.
