@@ -108,10 +108,11 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 /* Portada: capturas reales en carcasa e íconos de las apps */
 .hero-flow .phones{grid-column:2;grid-row:1 / span 4;align-self:center;margin:2rem 0 0}
-.phones{position:relative;margin:0;aspect-ratio:1/1.12;max-width:30rem}
-.phones .ph{position:absolute;width:48%;height:auto;top:0}
-.phones .ph-front{left:4%;top:6%}
-.phones .ph-back{right:4%;top:0}
+.phones{position:relative;margin:0;aspect-ratio:1/.95;max-width:32rem}
+.phones .ph{position:absolute;width:42%;height:auto}
+.phones .ph-l{left:0;top:9%}
+.phones .ph-r{right:0;top:9%}
+.phones .ph-c{left:29%;top:0;z-index:1}
 .apps li{grid-template-columns:3.5rem 1fr;align-items:start}
 .apps .ico{width:3.5rem;height:3.5rem;border-radius:22%;display:block;box-shadow:0 0 0 1px var(--rule)}
 @media (max-width:52rem){
