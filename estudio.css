@@ -120,3 +120,4 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
   .work{grid-template-columns:1fr}
   .frame{display:none}
 }
+.co{margin:0;max-width:40rem;color:var(--muted)}
