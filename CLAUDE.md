@@ -14,6 +14,7 @@ Sitio estático (HTML/CSS/JS sin build) de las apps de Aguapiedra Estudio. Domin
 
 - Todo lo que produce Aguapiedra como estudio lleva la línea Dieter Rams: `estudio.css` (Archivo de Google Fonts, retícula de 12 columnas, rojo del logo `#ED1C24` como único acento; `#C8141B` para texto pequeño). Las páginas de cada app conservan su marca.
 - Logo: `img/aguapiedra-logo.svg`, convertido de `C:\Diseño\AGUAPIEDRA ESTUDIO\logo aguapiedra.pdf`. No redibujar.
+- Portada: primero el estudio que hace apps (titular "An independent studio that makes iOS apps.", sección 01 Apps); empresas en segundo lugar (Tony 29-nov). No invertir esa jerarquía.
 - `/companies/` (EN) y `/empresas/` (ES), con hreflang entre ambas. Brief: `docs/briefs/empresas.md`. Voz del estudio, nunca primera persona; contacto hello@, sin teléfono.
 - No nombrar clientes ni proyectos confidenciales; el sistema de inteligencia de medios y redes va sin nombre ni cliente. Atrama, autorizado por su cliente (Tony 29-nov). Sin marcas de empleos anteriores de Tony.
 - `.vercelignore` deja fuera de la web `CLAUDE.md`, `docs/` y `.claude/`. Archivo interno nuevo = revisar que no se publique.
