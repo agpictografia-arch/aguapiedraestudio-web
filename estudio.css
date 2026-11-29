@@ -88,6 +88,24 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:2rem 0 3rem;border-top:1px solid var(--ink);font-size:.8125rem;color:var(--muted)}
 .foot nav{display:flex;gap:1.25rem;flex-wrap:wrap}
 
+/* Hero con animación de los 4 pasos (/empresas/, /companies/) */
+.hero-flow{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(2rem,5vw,4rem);align-items:start}
+.hero-flow>*{grid-column:1}
+.hero-flow .frame{grid-column:auto}
+.hero-flow .flow{grid-column:2;grid-row:1 / span 4;align-self:center;margin:3rem 0 0}
+.flow{margin:0}
+.flow svg{display:block;width:100%;height:auto;aspect-ratio:4/3;font-family:inherit}
+.flow-label{margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);min-height:1.25rem}
+.flow-n{color:var(--red-ink)}
+.flow-all{display:none;list-style:none;margin:0 0 .5rem;padding:0;gap:.25rem 1rem;flex-wrap:wrap;font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.flow-all span{color:var(--red-ink)}
+.flow-static .flow-label{display:none}
+.flow-static .flow-all{display:flex}
+@media (max-width:52rem){
+  .hero-flow{display:block}
+  .hero-flow .flow{margin:2.5rem 0 0}
+}
+
 @media (max-width:52rem){
   .sec-head,.sec-body{grid-column:1/-1}
   .sec-body{margin-top:2rem}
