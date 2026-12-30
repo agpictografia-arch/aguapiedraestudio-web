@@ -1,7 +1,7 @@
 /* Aguapiedra Estudio — línea Dieter Rams. Rojo del logo como único acento. */
 :root{
   color-scheme:light;
-  --paper:#F4F3EF;
+  --paper:#F4F3EF; /* crema: decisión de Tony, 30-dic-2026; no se alinea con el blanco de los documentos */
   --ink:#161616;
   --muted:#5E5E5B;
   --rule:#D6D4CD;
@@ -60,15 +60,9 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .steps h3{font-size:1rem;font-weight:600;margin:0 0 .4rem}
 .steps p{margin:0;color:var(--muted);font-size:.9375rem}
 
-/* Trabajo hecho */
-.work{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.work li{background:var(--paper);padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;min-height:11rem}
-.work .tag{font-size:.875rem;color:var(--muted)}
-.work h3{font-size:1.25rem;font-weight:600;margin:0}
-.work p{margin:0;color:var(--muted);font-size:.9375rem}
-.work .go{margin-top:auto;font-size:.875rem;font-weight:500}
-.work li.wide{grid-column:1/-1;min-height:0}
-.work li.wide p{max-width:44rem}
+/* Trabajo hecho: filas de .rows, con etiqueta y enlace al final */
+.work .tag{margin-top:.5rem;font-size:.875rem}
+.work .go{display:inline-block;margin-top:.5rem;font-size:.875rem;font-weight:500}
 
 /* Texto grande y fila de enlaces (portada) */
 .big{font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.4;letter-spacing:-.01em;margin:0;max-width:40rem}
@@ -127,7 +121,6 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
   .steps{grid-template-columns:1fr}
   .steps li,.steps li+li{padding:1.25rem 0 0;border-left:0}
   .steps li+li{border-top:1px solid var(--rule)}
-  .work{grid-template-columns:1fr}
   .frame{display:none}
 }
 .co{margin:0;max-width:40rem;color:var(--muted)}

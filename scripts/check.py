@@ -5,6 +5,7 @@
 
 Solo librería estándar. Las reglas vienen de CLAUDE.md; si cambia una, cambia aquí.
 """
+import html
 import json
 import re
 import subprocess
@@ -94,6 +95,8 @@ for url, p in paginas.items():
         token = re.search(r"[?&]ct=([\w-]+)", ref)
         if token:
             tokens.setdefault(token[1], set()).add(url)
+        elif destino.netloc == "apps.apple.com":
+            falla(url, f"enlace al App Store sin token: {ref}")
         if destino.scheme not in ("http", "https") or destino.netloc != urlparse(SITE).netloc:
             continue
         ruta = unquote(destino.path) or "/"
@@ -120,8 +123,13 @@ for url, p in paginas.items():
     if url in ESTUDIO:
         for clase in sorted({"eyebrow", "num"} & p.clases):
             falla(url, f"Rams v2: clase .{clase}")
-        if "→" in (ROOT / url.lstrip("/") / "index.html").read_text(encoding="utf-8"):
-            falla(url, "Rams v2: flecha en el texto")
+        texto = html.unescape((ROOT / url.lstrip("/") / "index.html").read_text(encoding="utf-8"))
+        for estilo in ("uppercase", "letter-spacing"):
+            if estilo in texto:
+                falla(url, f"Rams v2: {estilo} en la página")
+        for simbolo, nombre in (("→", "flecha"), ("·", "punto medio"), ("—", "guion largo")):
+            if simbolo in texto:
+                falla(url, f"Rams v2: {nombre} en el texto")
 
 for url in sorted((ESTUDIO | SIN_ANALYTICS) - paginas.keys()):
     falla(url, "página esperada que no existe")
