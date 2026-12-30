@@ -2,11 +2,15 @@
 
 Sitio estático (HTML/CSS/JS sin build) de las apps de Aguapiedra Estudio. Dominio en `CNAME`.
 
+## Check
+
+`python scripts/check.py` dice si el sitio pasa o no pasa (sale con 0 o con 1): enlaces y anclas, canonical, hreflang, sitemap, Analytics, tokens del App Store, reglas de Rams v2 y archivos internos excluidos. Correrlo antes de cada commit. Después de publicar, `python scripts/check.py --prod`. Si cambia una regla de este archivo, cambia también en el script.
+
 ## Hosting (09-nov-2026, OK de Tony)
 
 - Se sirve desde **Vercel**, proyecto `aguapiedraestudio-web` (equipo Aguapiedra Estudio, Hobby), conectado a este repo: push a `main` = deploy de producción. GitHub Pages ya no recibe tráfico (los A/AAAA de GitHub y el CNAME `www` se borraron del DNS de Vercel); `CNAME` se queda en el repo solo como respaldo para volver atrás.
 - `vercel.json`: `trailingSlash: true` (mismas URLs que en GitHub Pages). `www` redirige al dominio principal.
-- **Vercel Web Analytics** (sin cookies): script `/_vercel/insights/script.js` en la raíz y en todas las páginas de Picot. No se pone en las páginas legales de Mend ni de Marelle. Página nueva de Picot o de la landing de Marelle = agregar el script.
+- **Vercel Web Analytics** (sin cookies): script `/_vercel/insights/script.js` en las 4 páginas del estudio, en todas las de Picot y en la landing de Marelle. No se pone en las páginas legales de Mend ni de Marelle. Página nueva del estudio, de Picot o de la landing de Marelle = agregar el script.
 - **IndexNow:** clave en `9fcaa630bbd44705907cbc128509558c.txt` (raíz, no borrar). Tras publicar páginas nuevas o cambios, avisar con `https://api.indexnow.org/indexnow?url=<url>&key=<clave>`.
 - DNS: no tocar MX, TXT (SPF, `apple-domain`, `_dmarc`) ni `sig1._domainkey`: son el correo de iCloud.
 
@@ -17,12 +21,13 @@ Sitio estático (HTML/CSS/JS sin build) de las apps de Aguapiedra Estudio. Domin
 - Portada: primero el estudio que hace apps (titular "An independent studio that makes iOS apps.", primera sección Apps); empresas en segundo lugar (Tony 29-nov). No invertir esa jerarquía.
 - Todo lo del estudio va en inglés y español (Tony 29-nov): portada `/` (EN) y `/es/` (ES); `/companies/` (EN) y `/empresas/` (ES), con hreflang entre cada par. Página nueva del estudio = sus dos idiomas. Brief: `docs/briefs/empresas.md`. Voz del estudio, nunca primera persona; contacto hello@, sin teléfono.
 - No nombrar clientes ni proyectos confidenciales; el sistema de inteligencia de medios y redes va sin nombre ni cliente. Atrama, autorizado por su cliente (Tony 29-nov). Sin marcas de empleos anteriores de Tony.
-- `.vercelignore` deja fuera de la web `CLAUDE.md`, `STATUS.md`, `docs/` y `.claude/`. Archivo interno nuevo = revisar que no se publique.
+- `.vercelignore` deja fuera de la web `CLAUDE.md`, `STATUS.md`, `docs/`, `scripts/` y `.claude/`. Archivo interno nuevo = revisar que no se publique.
 
 ## Gates de Tony
 
+- **G2, no se construye sin brief aprobado:** antes de una tarea de Frente «Build · Code», leer por MCP la fila del proyecto en Notion › Proyectos. Si Fase ≠ Build o «Brief aprobado» está vacío, no construir: abrir o reusar la fila «Aprobar Brief de arranque (G2) · Aguapiedra Estudio · Web» en Esperando a Tony y detenerse. No aplica a mantenimiento del método (Frente «Legal · Admin»).
 - **Push o merge a `main` = publicar la web.** Solo con OK explícito de Tony y solo textos ratificados por él.
-- Ramas de trabajo (`picot/...`) se pueden empujar; no publican.
+- Ramas de trabajo (`estudio/...`, `picot/...`) se pueden empujar; no publican.
 
 ## Picot (`/picot/`)
 

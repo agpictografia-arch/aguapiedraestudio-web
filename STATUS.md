@@ -1,20 +1,17 @@
 # STATUS — aguapiedraestudio-web
 
-Actualizado: 30-dic-2026
-
-## En curso
-- Nada en curso.
+Actualizado: 30-dic-2026. Solo estado técnico; los pendientes viven en Notion › Tareas.
 
 ## Producción
-- Las 4 páginas del estudio (`/`, `/es/`, `/companies/`, `/empresas/`) están en Rams v2, publicadas el 30-dic-2026 con OK de Tony. Cambio: `d50c2cd`.
+- Vercel, proyecto `aguapiedraestudio-web`: cada push a `main` publica. Versión en vivo: la punta de `origin/main`.
+- Las 4 páginas del estudio (`/`, `/es/`, `/companies/`, `/empresas/`) están en Rams v2 desde el 30-dic-2026 (`d50c2cd`).
+- `www` redirige al dominio principal. Archivos internos en 404.
 
-## Verificado al publicar
-- `npx impeccable detect index.html es/index.html companies/index.html empresas/index.html`: 0 `hero-eyebrow-chip`, `kicker-above-heading`, `numbered-section-labels` y `low-contrast`.
-- Siguen 4 `cramped-padding` (falso positivo: la primera fila no tiene borde) y 2 `shape-assembled-illustration` (la animación de pasos); el brief no los pide.
-- Animación de pasos: recorre los 4 pasos y con movimiento reducido queda fija en el estado final.
+## Check
+- `python scripts/check.py`: pasa, 23 páginas. Con `--prod` revisa también el sitio en vivo.
+- Avisos conocidos: `/picot/privacy/` y `/picot/support/` no tienen `canonical`.
+- `npx impeccable detect` en las 4 páginas del estudio: quedan 4 `cramped-padding` (falso positivo: la primera fila no tiene borde) y 2 `shape-assembled-illustration` (la animación de pasos).
 
-## Fuera del brief, por decidir
-- Punto medio en etiquetas («iOS · Salud») y en el paso de la animación.
-- «HOY» y «DESPUÉS» en mayúsculas espaciadas dentro de la animación.
-- Imágenes para compartir (`img/og/`): la de empresas trae la etiqueta en mayúsculas que se quitó de la página.
-- Fondo crema `#F4F3EF`; los documentos Rams v2 usan blanco.
+## Ramas sin integrar
+- `marelle/prototipo-web`: fuente del prototipo de la landing de Marelle; se conserva.
+- `picot/modelo-prueba-7d`: sin integrar a `main`.
