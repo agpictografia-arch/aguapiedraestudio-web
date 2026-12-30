@@ -17,7 +17,7 @@ Sitio estático (HTML/CSS/JS sin build) de las apps de Aguapiedra Estudio. Domin
 - Portada: primero el estudio que hace apps (titular "An independent studio that makes iOS apps.", primera sección Apps); empresas en segundo lugar (Tony 29-nov). No invertir esa jerarquía.
 - Todo lo del estudio va en inglés y español (Tony 29-nov): portada `/` (EN) y `/es/` (ES); `/companies/` (EN) y `/empresas/` (ES), con hreflang entre cada par. Página nueva del estudio = sus dos idiomas. Brief: `docs/briefs/empresas.md`. Voz del estudio, nunca primera persona; contacto hello@, sin teléfono.
 - No nombrar clientes ni proyectos confidenciales; el sistema de inteligencia de medios y redes va sin nombre ni cliente. Atrama, autorizado por su cliente (Tony 29-nov). Sin marcas de empleos anteriores de Tony.
-- `.vercelignore` deja fuera de la web `CLAUDE.md`, `docs/` y `.claude/`. Archivo interno nuevo = revisar que no se publique.
+- `.vercelignore` deja fuera de la web `CLAUDE.md`, `STATUS.md`, `docs/` y `.claude/`. Archivo interno nuevo = revisar que no se publique.
 
 ## Gates de Tony
 
